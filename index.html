@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Punith Kumar — Senior Pre-Sales Engineer</title>
+<meta name="description" content="Punith Kumar — Senior Pre-Sales Engineer, 12+ years architecting and winning enterprise & government cybersecurity deals across the Middle East, Turkey & Africa.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0D1117;
+    --panel:#141924;
+    --panel-2:#181f2c;
+    --line:#262E3D;
+    --text:#E7EAF0;
+    --muted:#8A93A6;
+    --amber:#E8A33D;
+    --steel:#5B8DEF;
+    --display:'Space Grotesk', sans-serif;
+    --body:'IBM Plex Sans', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+    --max:1080px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
+  }
+
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--text);
+    font-family:var(--body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:inherit; }
+
+  .wrap{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- Top nav ---------- */
+  .nav{
+    position:sticky; top:0; z-index:40;
+    background:rgba(13,17,23,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .nav-id{
+    font-family:var(--mono); font-size:13px; letter-spacing:0.06em;
+    color:var(--muted);
+  }
+  .nav-id b{ color:var(--text); font-weight:500; }
+  .nav-links{ display:flex; gap:26px; list-style:none; margin:0; padding:0; }
+  .nav-links a{
+    font-family:var(--mono); font-size:12.5px; text-decoration:none;
+    color:var(--muted); letter-spacing:0.05em; text-transform:uppercase;
+    transition:color .2s ease;
+  }
+  .nav-links a:hover{ color:var(--amber); }
+  @media (max-width:700px){ .nav-links{ display:none; } }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding:96px 0 72px;
+    border-bottom:1px solid var(--line);
+  }
+  .radar{
+    position:absolute; top:50%; right:-180px; transform:translateY(-50%);
+    width:640px; height:640px; pointer-events:none;
+    opacity:0.5;
+  }
+  .radar circle{ fill:none; stroke:var(--line); stroke-width:1; }
+  .radar .sweep{
+    transform-origin:320px 320px;
+    animation:sweep 10s linear infinite;
+  }
+  @keyframes sweep{ from{ transform:rotate(0deg);} to{ transform:rotate(360deg);} }
+
+  .eyebrow{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:0.14em;
+    color:var(--amber); text-transform:uppercase;
+    display:flex; align-items:center; gap:10px; margin-bottom:22px;
+  }
+  .eyebrow::before{
+    content:""; width:7px; height:7px; background:var(--amber); border-radius:50%;
+    box-shadow:0 0 0 3px rgba(232,163,61,0.18);
+  }
+
+  h1{
+    font-family:var(--display); font-weight:700;
+    font-size:clamp(38px, 6vw, 66px);
+    line-height:1.02; letter-spacing:-0.01em;
+    margin:0 0 14px;
+  }
+  .role-line{
+    font-family:var(--body); font-size:clamp(16px,2.4vw,20px);
+    color:var(--muted); max-width:600px; margin:0 0 32px;
+  }
+  .role-line b{ color:var(--text); font-weight:600; }
+
+  .stat-row{ display:flex; flex-wrap:wrap; gap:12px; margin-bottom:36px; }
+  .stat-chip{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:0.03em;
+    border:1px solid var(--line); color:var(--text);
+    padding:8px 14px; border-radius:3px; background:var(--panel);
+  }
+  .stat-chip b{ color:var(--amber); }
+
+  .cta-row{ display:flex; gap:14px; flex-wrap:wrap; }
+  .btn{
+    font-family:var(--mono); font-size:13px; letter-spacing:0.04em;
+    text-decoration:none; padding:13px 22px; border-radius:3px;
+    display:inline-flex; align-items:center; gap:8px;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn-primary{ background:var(--amber); color:#1A1200; font-weight:500; }
+  .btn-primary:hover{ transform:translateY(-1px); background:#f0b356; }
+  .btn-ghost{ border:1px solid var(--line); color:var(--text); }
+  .btn-ghost:hover{ border-color:var(--steel); color:var(--steel); transform:translateY(-1px); }
+
+  /* ---------- Section shell ---------- */
+  section{ padding:72px 0; border-bottom:1px solid var(--line); }
+  .sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:40px; }
+  .sec-num{ font-family:var(--mono); color:var(--amber); font-size:13px; }
+  .sec-title{ font-family:var(--display); font-weight:600; font-size:clamp(22px,3vw,30px); margin:0; }
+  .sec-line{ flex:1; height:1px; background:var(--line); }
+  .sec-sub{ font-family:var(--mono); font-size:12.5px; color:var(--muted); margin:-28px 0 36px; }
+
+  /* ---------- About ---------- */
+  .about-grid{ display:grid; grid-template-columns:1.3fr 1fr; gap:56px; }
+  @media (max-width:800px){ .about-grid{ grid-template-columns:1fr; } }
+  .about-lead{ font-size:18px; color:var(--text); max-width:62ch; }
+  .about-lead b{ color:var(--amber); font-weight:600; }
+  .field-list{ font-family:var(--mono); font-size:13px; color:var(--muted); }
+  .field-list dt{ color:var(--muted); }
+  .field-list dd{ margin:0 0 16px; color:var(--text); }
+  .field-list dt::before{ content:"// "; color:var(--amber); }
+
+  /* ---------- Capabilities ---------- */
+  .cap-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  @media (max-width:800px){ .cap-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px){ .cap-grid{ grid-template-columns:1fr; } }
+  .cap-card{
+    background:var(--panel); padding:26px 22px; transition:background .2s ease;
+  }
+  .cap-card:hover{ background:var(--panel-2); }
+  .cap-tag{ font-family:var(--mono); font-size:11px; color:var(--steel); letter-spacing:0.06em; }
+  .cap-card h3{ font-family:var(--display); font-size:16.5px; margin:10px 0 8px; font-weight:600; }
+  .cap-card p{ font-size:13.5px; color:var(--muted); margin:0; }
+
+  /* ---------- Experience timeline ---------- */
+  .tl{ position:relative; padding-left:28px; border-left:1px solid var(--line); }
+  .tl-item{ position:relative; padding-bottom:40px; }
+  .tl-item:last-child{ padding-bottom:0; }
+  .tl-item::before{
+    content:""; position:absolute; left:-33px; top:4px;
+    width:9px; height:9px; border-radius:50%;
+    background:var(--ink); border:2px solid var(--amber);
+  }
+  .tl-item.compact::before{ border-color:var(--steel); }
+  .tl-meta{
+    font-family:var(--mono); font-size:12px; color:var(--muted);
+    display:flex; gap:10px; flex-wrap:wrap; margin-bottom:6px;
+  }
+  .tl-meta .dates{ color:var(--steel); }
+  .tl-item h3{ font-family:var(--display); font-size:19px; margin:0 0 4px; font-weight:600; }
+  .tl-item .org{ color:var(--muted); font-size:14px; margin-bottom:10px; }
+  .tl-item ul{ margin:0; padding-left:18px; color:var(--text); font-size:14.5px; }
+  .tl-item li{ margin-bottom:6px; }
+  .tl-item p.summary{ font-size:14px; color:var(--text); margin:0; }
+
+  /* ---------- Regions ---------- */
+  .region-row{ display:flex; flex-wrap:wrap; gap:10px; }
+  .region-pill{
+    font-family:var(--mono); font-size:12.5px; color:var(--text);
+    border:1px solid var(--line); padding:8px 16px; border-radius:20px;
+  }
+
+  /* ---------- Engagements ---------- */
+  .eng-group{ margin-bottom:28px; }
+  .eng-group:last-child{ margin-bottom:0; }
+  .eng-cat{ font-family:var(--mono); font-size:11.5px; color:var(--steel); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:12px; }
+  .eng-row{ display:flex; flex-wrap:wrap; gap:10px; }
+  .eng-pill{
+    font-family:var(--body); font-size:13.5px; color:var(--text);
+    background:var(--panel); border:1px solid var(--line);
+    padding:9px 15px; border-radius:4px;
+  }
+  .eng-pill span{ font-family:var(--mono); color:var(--muted); font-size:11.5px; }
+  .eng-note{ font-family:var(--mono); font-size:12px; color:var(--muted); margin-top:24px; font-style:italic; }
+
+  /* ---------- Credentials ---------- */
+  .cred-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:640px){ .cred-grid{ grid-template-columns:1fr; } }
+  .cred-card{ border:1px solid var(--line); padding:22px; border-radius:4px; background:var(--panel); }
+  .cred-card .k{ font-family:var(--mono); font-size:11px; color:var(--steel); letter-spacing:0.06em; }
+  .cred-card h3{ font-family:var(--display); font-size:16px; margin:8px 0 8px; }
+  .cred-card p{ color:var(--muted); font-size:13.5px; margin:0 0 6px; line-height:1.55; }
+  .cred-card ul{ margin:8px 0 0; padding-left:18px; color:var(--muted); font-size:13px; }
+  .cred-card li{ margin-bottom:4px; }
+
+  /* ---------- Contact ---------- */
+  .contact{ text-align:left; }
+  .contact-grid{ display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:32px; }
+  .contact h2{ font-family:var(--display); font-size:clamp(26px,4vw,40px); max-width:480px; margin:0 0 8px; }
+  .contact p{ color:var(--muted); max-width:440px; }
+  .contact-links{ display:flex; flex-direction:column; gap:10px; font-family:var(--mono); font-size:14px; }
+  .contact-links a{ text-decoration:none; color:var(--text); border-bottom:1px solid var(--line); padding-bottom:2px; transition:border-color .2s ease, color .2s ease; }
+  .contact-links a:hover{ color:var(--amber); border-color:var(--amber); }
+
+  footer{ padding:28px 0; }
+  footer .wrap{ display:flex; justify-content:space-between; color:var(--muted); font-family:var(--mono); font-size:12px; flex-wrap:wrap; gap:8px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="nav-id"><b>PUNITH KUMAR</b> · Dubai, UAE</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#capabilities">Capabilities</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#engagements">Engagements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="radar" viewBox="0 0 640 640" aria-hidden="true">
+    <circle cx="320" cy="320" r="80"></circle>
+    <circle cx="320" cy="320" r="160"></circle>
+    <circle cx="320" cy="320" r="240"></circle>
+    <circle cx="320" cy="320" r="320"></circle>
+    <g class="sweep">
+      <path d="M320 320 L320 0" stroke="url(#g)" stroke-width="2"></path>
+      <defs>
+        <linearGradient id="g" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0%" stop-color="#E8A33D" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#E8A33D" stop-opacity="0.55"/>
+        </linearGradient>
+      </defs>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="eyebrow">Field Briefing · Available for new engagements</div>
+    <h1>Punith Kumar</h1>
+    <p class="role-line"><b>Senior Pre-Sales Engineer</b> — 12+ years architecting and winning complex enterprise &amp; government cybersecurity deals across the Middle East, Turkey &amp; Africa.</p>
+    <div class="stat-row">
+      <span class="stat-chip"><b>12+ yrs</b> · presales &amp; solution engineering</span>
+      <span class="stat-chip"><b>META</b> · region coverage</span>
+      <span class="stat-chip"><b>Enterprise + Government</b> · accounts</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="cv.pdf">Download CV ↓</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">About</h2><span class="sec-line"></span></div>
+    <div class="about-grid">
+      <p class="about-lead">
+        I lead <b>technical discovery, PoV/PoC programs and RFP/RFI responses</b> that displace
+        legacy network and web security architectures in favor of modern, prevention-first designs.
+        Over 12+ years across the region, I've worked with CISOs and C-level stakeholders to translate
+        complex security architecture into ROI, risk reduction and compliance value — and helped
+        channel partners and distributors scale technical wins independently across enterprise and
+        public-sector accounts.
+      </p>
+      <dl class="field-list">
+        <dt>Based in</dt>
+        <dd>Dubai, United Arab Emirates</dd>
+        <dt>Focus</dt>
+        <dd>Enterprise &amp; government cybersecurity pre-sales</dd>
+        <dt>Region</dt>
+        <dd>Middle East · Turkey · Africa</dd>
+        <dt>Works with</dt>
+        <dd>CISOs, IT leaders, channel partners &amp; GSIs</dd>
+        <dt>Languages</dt>
+        <dd>English, Kannada, Tamil, Hindi</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Capability areas</h2><span class="sec-line"></span></div>
+    <div class="cap-grid">
+      <div class="cap-card">
+        <div class="cap-tag">DISCOVERY</div>
+        <h3>Technical Pre-Sales &amp; Solution Architecture</h3>
+        <p>Scoping customer environments and mapping the right architecture to real business requirements.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">VALIDATION</div>
+        <h3>PoV / PoC Design &amp; Delivery</h3>
+        <p>Running structured proof-of-value programs that prove impact fast and de-risk the decision.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">PROCUREMENT</div>
+        <h3>RFP/RFI/RFQ &amp; Competitive Displacement</h3>
+        <p>Leading technical response strategy and displacing legacy vendors in enterprise &amp; government tenders.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">NETWORK &amp; WEB</div>
+        <h3>Firewall &amp; Secure Web Gateway Architecture</h3>
+        <p>Firewall, proxy (PAC / explicit / transparent) and SSL/TLS inspection architecture for enterprise networks.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">DATA SECURITY</div>
+        <h3>Data Loss Prevention &amp; Posture Management</h3>
+        <p>Designing controls that discover, classify and protect sensitive data across cloud, endpoint and network.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">IDENTITY &amp; ACCESS</div>
+        <h3>Zero Trust &amp; Identity Architecture</h3>
+        <p>SAML/OIDC authentication and zero trust network access design for modern, hybrid environments.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">ENDPOINT &amp; VDI</div>
+        <h3>Virtual Desktop &amp; Unified Endpoint Management</h3>
+        <p>Architecting secure virtual desktop and endpoint management environments for distributed workforces.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">CLOUD</div>
+        <h3>Cloud Security (Azure &amp; AWS)</h3>
+        <p>Extending security architecture and identity fundamentals into cloud-native environments.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">ENABLEMENT</div>
+        <h3>Stakeholder &amp; Channel Enablement</h3>
+        <p>Bringing CISOs, technical teams and channel/GSI partners to a shared, confident decision.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Experience</h2><span class="sec-line"></span></div>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-meta"><span class="dates">2019 — Present</span> · Dubai, UAE</div>
+        <h3>Senior Pre-Sales Engineer</h3>
+        <div class="org">Mindware Technology Trading LLC</div>
+        <ul>
+          <li>Own the technical win for enterprise &amp; government accounts across the META region — leading discovery, solution architecture, competitive positioning and PoV/PoC delivery for multi-vendor cybersecurity opportunities.</li>
+          <li>Subject-matter expert across a broad security portfolio spanning network, web and email security, data loss prevention, data security posture management and cloud access security — owning solution architecture and competitive differentiation.</li>
+          <li>Design and troubleshoot secure web gateway and proxy architectures, SSL/TLS inspection, and modern authentication integrations as part of technical evaluations and production rollouts.</li>
+          <li>Extended technical evaluation and RFP scope into virtual desktop infrastructure, unified endpoint management and email security for regional enterprise &amp; government accounts.</li>
+          <li>Translate complex security architecture into business value — ROI, risk reduction, compliance alignment — for stakeholders from technical administrators to C-level executives.</li>
+          <li>Deliver end-to-end professional services: solution design, implementation, optimization and post-deployment support, while mentoring junior technical team members.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-meta"><span class="dates">Mar 2017 — Aug 2019</span> · UAE</div>
+        <h3>Information System Consultant</h3>
+        <div class="org">Emaar Technologies (GBM Payroll)</div>
+        <ul>
+          <li>Proposed and designed technical solutions and PoC prototypes addressing customer business and security requirements.</li>
+          <li>Delivered product demonstrations and technical presentations for prospective customers via virtual and on-site engagements.</li>
+          <li>Subject-matter expert in technical solution design across firewall, data loss prevention and security analytics evaluations.</li>
+          <li>Participated in RFI/RFP responses, bid coordination, prospect qualification and technical discovery.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-meta"><span class="dates">Oct 2015 — Feb 2017</span> · India</div>
+        <h3>Pre-Sales Security Consultant</h3>
+        <div class="org">Inflow Technologies Pvt Ltd</div>
+        <ul>
+          <li>Led design and presentation of end-to-end cybersecurity solutions — architectures, PoCs and prototypes aligned to business, security and compliance needs.</li>
+          <li>Owned the full pre-sales lifecycle: opportunity qualification, technical discovery, solution positioning, proposals and RFI/RFP/RFQ responses.</li>
+          <li>Subject-matter expert in solution architecture and pre-sales across next-generation firewall, intrusion prevention and network security evaluations.</li>
+        </ul>
+      </div>
+      <div class="tl-item compact">
+        <div class="tl-meta"><span class="dates">Jul 2014 — Sep 2015</span> · India</div>
+        <h3>Technical Presales Engineer</h3>
+        <div class="org">Foresight Software Solutions</div>
+        <p class="summary">Drove pre-sales activities and opportunity progression alongside the Business Development Manager, aligning proposed security solutions to customer requirements and supporting deal registration through to closure.</p>
+      </div>
+      <div class="tl-item compact">
+        <div class="tl-meta"><span class="dates">Jun 2013 — Jun 2014</span> · India</div>
+        <h3>Information Technology Support Engineer</h3>
+        <div class="org">PowerTech LLC</div>
+        <p class="summary">Delivered implementation, migration, support and troubleshooting across firewalls, proxy, endpoint, VPN, cloud apps and data loss prevention tooling, including vulnerability scanning and compliance-aligned risk assessments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="regions">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">Region coverage</h2><span class="sec-line"></span></div>
+    <div class="region-row">
+      <span class="region-pill">UAE</span>
+      <span class="region-pill">Saudi Arabia</span>
+      <span class="region-pill">Bahrain</span>
+      <span class="region-pill">Oman</span>
+      <span class="region-pill">Pakistan</span>
+      <span class="region-pill">Qatar</span>
+      <span class="region-pill">Kuwait</span>
+      <span class="region-pill">India</span>
+    </div>
+  </div>
+</section>
+
+<section id="engagements">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">Selected engagements</h2><span class="sec-line"></span></div>
+    <p class="sec-sub">Enterprise &amp; government organizations I've delivered technical wins for</p>
+
+    <div class="eng-group">
+      <div class="eng-cat">Government &amp; Public Sector</div>
+      <div class="eng-row">
+        <span class="eng-pill">Mohamed Bin Zayed Al Nahyan Private Office <span>UAE</span></span>
+        <span class="eng-pill">Amiri Diwan <span>UAE</span></span>
+        <span class="eng-pill">Abu Dhabi Accountability Authority <span>UAE</span></span>
+        <span class="eng-pill">UAE Accountability Authority <span>UAE</span></span>
+        <span class="eng-pill">Taif Municipality <span>KSA</span></span>
+        <span class="eng-pill">Dubai Sports Council <span>UAE</span></span>
+        <span class="eng-pill">KATIM <span>UAE</span></span>
+      </div>
+    </div>
+
+    <div class="eng-group">
+      <div class="eng-cat">Financial Services</div>
+      <div class="eng-row">
+        <span class="eng-pill">APNA Bank <span>Pakistan</span></span>
+        <span class="eng-pill">Oman Arab Bank <span>Oman</span></span>
+        <span class="eng-pill">RAKEZ <span>UAE</span></span>
+      </div>
+    </div>
+
+    <div class="eng-group">
+      <div class="eng-cat">Enterprise</div>
+      <div class="eng-row">
+        <span class="eng-pill">Gulf Air <span>Bahrain</span></span>
+        <span class="eng-pill">Emirates Flight Catering <span>UAE</span></span>
+        <span class="eng-pill">Yusuf Bin Ahmed Kanoo Group <span>Bahrain / UAE</span></span>
+        <span class="eng-pill">Shoba Realty <span>UAE</span></span>
+      </div>
+    </div>
+
+    <p class="eng-note">Specific deal sizes and win-rate metrics available for discussion at interview.</p>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">Education &amp; credentials</h2><span class="sec-line"></span></div>
+    <div class="cred-grid">
+      <div class="cred-card">
+        <div class="k">EDUCATION</div>
+        <h3>Bachelor of Computer Applications</h3>
+        <p>Sathya Jyothi College, Periyar Maniammai University, India · 2009 – 2012</p>
+      </div>
+      <div class="cred-card">
+        <div class="k">SECURITY CERTIFICATIONS</div>
+        <h3>Ethical Hacking &amp; Network Security</h3>
+        <ul>
+          <li>Certified Ethical Hacker (CEH v9)</li>
+          <li>Firewall administration &amp; engineering (associate + professional level)</li>
+          <li>Accredited Services Partner Program, network security track</li>
+        </ul>
+      </div>
+      <div class="cred-card">
+        <div class="k">DATA &amp; CLOUD SECURITY</div>
+        <h3>Data Security &amp; Cloud Platforms</h3>
+        <ul>
+          <li>Data loss prevention &amp; data security posture management — administrator &amp; deployment level</li>
+          <li>AWS Solutions Architect – Associate</li>
+          <li>Azure Security Engineer (AZ-500); Security, Compliance &amp; Identity Fundamentals</li>
+        </ul>
+      </div>
+      <div class="cred-card">
+        <div class="k">APPLICATION &amp; SALES</div>
+        <h3>Application Delivery &amp; Cloud Sales</h3>
+        <ul>
+          <li>Load balancing, email gateway, WAF &amp; web security gateway administration</li>
+          <li>Cloud workspace &amp; cloud sales credentials</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="border-bottom:none;">
+  <div class="wrap contact">
+    <div class="sec-head"><span class="sec-num">07</span><h2 class="sec-title">Contact</h2><span class="sec-line"></span></div>
+    <div class="contact-grid">
+      <div>
+        <h2>Let's talk about your next security architecture decision.</h2>
+        <p>Open to new opportunities and conversations across the region. Reach out directly or connect on LinkedIn.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:Punith.skumar@gmail.com">Punith.skumar@gmail.com</a>
+        <a href="https://linkedin.com/in/punithkumars" target="_blank" rel="noopener">linkedin.com/in/punithkumars</a>
+        <a href="tel:+971582592833">+971 58 259 2833</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Punith Kumar</span>
+    <span>Dubai, UAE · META region</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
