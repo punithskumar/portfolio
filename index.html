@@ -83,6 +83,17 @@
     padding:96px 0 72px;
     border-bottom:1px solid var(--line);
   }
+  .hero-top{ display:flex; align-items:center; gap:28px; margin-bottom:22px; }
+  .avatar{
+    width:104px; height:104px; border-radius:50%;
+    object-fit:cover; flex-shrink:0;
+    border:2px solid var(--line);
+    box-shadow:0 0 0 6px rgba(232,163,61,0.08);
+  }
+  @media (max-width:520px){
+    .hero-top{ flex-direction:column; align-items:flex-start; gap:18px; }
+    .avatar{ width:84px; height:84px; }
+  }
   .radar{
     position:absolute; top:50%; right:-180px; transform:translateY(-50%);
     width:640px; height:640px; pointer-events:none;
@@ -220,6 +231,7 @@
   .cred-card p{ color:var(--muted); font-size:13.5px; margin:0 0 6px; line-height:1.55; }
   .cred-card ul{ margin:8px 0 0; padding-left:18px; color:var(--muted); font-size:13px; }
   .cred-card li{ margin-bottom:4px; }
+  .tech-strip{ margin-top:32px; }
 
   /* ---------- Contact ---------- */
   .contact{ text-align:left; }
@@ -267,8 +279,11 @@
   </svg>
   <div class="wrap">
     <div class="eyebrow">Field Briefing · Available for new engagements</div>
-    <h1>Punith Kumar</h1>
-    <p class="role-line"><b>Senior Pre-Sales Engineer</b> — 12+ years architecting and winning complex enterprise &amp; government cybersecurity deals across the Middle East, Turkey &amp; Africa.</p>
+    <div class="hero-top">
+      <img class="avatar" src="photo.jpg" alt="Punith Kumar" width="104" height="104">
+      <h1>Punith Kumar</h1>
+    </div>
+    <p class="role-line"><b>Senior Pre-Sales Engineer</b> <span style="color:var(--muted)">(Acting Team Lead — Pre-Sales)</span> — 12+ years architecting and winning complex enterprise &amp; government cybersecurity deals across the Middle East, Turkey &amp; Africa.</p>
     <div class="stat-row">
       <span class="stat-chip"><b>12+ yrs</b> · presales &amp; solution engineering</span>
       <span class="stat-chip"><b>META</b> · region coverage</span>
@@ -291,7 +306,9 @@
         Over 12+ years across the region, I've worked with CISOs and C-level stakeholders to translate
         complex security architecture into ROI, risk reduction and compliance value — and helped
         channel partners and distributors scale technical wins independently across enterprise and
-        public-sector accounts.
+        public-sector accounts. I manage the full opportunity lifecycle in Salesforce CRM and partner
+        with renewals teams on account health checks that surface upsell and cross-sell opportunities
+        across the existing base.
       </p>
       <dl class="field-list">
         <dt>Based in</dt>
@@ -334,6 +351,11 @@
         <p>Firewall, proxy (PAC / explicit / transparent) and SSL/TLS inspection architecture for enterprise networks.</p>
       </div>
       <div class="cap-card">
+        <div class="cap-tag">ISOLATION &amp; CROSS-DOMAIN</div>
+        <h3>Secure Remote Browsing &amp; Hardware-Enforced Access</h3>
+        <p>Everfox (cross-domain, browser isolation) and Garrison (hardware-enforced secure access) as part of high-assurance architecture for regulated and government accounts.</p>
+      </div>
+      <div class="cap-card">
         <div class="cap-tag">DATA SECURITY</div>
         <h3>Data Loss Prevention &amp; Posture Management</h3>
         <p>Designing controls that discover, classify and protect sensitive data across cloud, endpoint and network.</p>
@@ -354,9 +376,19 @@
         <p>Extending security architecture and identity fundamentals into cloud-native environments.</p>
       </div>
       <div class="cap-card">
+        <div class="cap-tag">ENDPOINT SECURITY</div>
+        <h3>Microsoft Security (Defender, EDR)</h3>
+        <p>Extending technical evaluation and RFP scope into Microsoft Defender and EDR alongside existing endpoint architectures.</p>
+      </div>
+      <div class="cap-card">
         <div class="cap-tag">ENABLEMENT</div>
         <h3>Stakeholder &amp; Channel Enablement</h3>
         <p>Bringing CISOs, technical teams and channel/GSI partners to a shared, confident decision.</p>
+      </div>
+      <div class="cap-card">
+        <div class="cap-tag">PIPELINE</div>
+        <h3>CRM &amp; Renewals Collaboration</h3>
+        <p>Managing opportunity pipeline, PoC/demo tracking and KPI reporting in Salesforce, partnering with renewals on account health and upsell/cross-sell.</p>
       </div>
     </div>
   </div>
@@ -368,13 +400,15 @@
     <div class="tl">
       <div class="tl-item">
         <div class="tl-meta"><span class="dates">2019 — Present</span> · Dubai, UAE</div>
-        <h3>Senior Pre-Sales Engineer</h3>
+        <h3>Senior Pre-Sales Engineer <span style="color:var(--muted); font-weight:400; font-size:14px;">(Acting Team Lead — Pre-Sales)</span></h3>
         <div class="org">Mindware Technology Trading LLC</div>
         <ul>
           <li>Own the technical win for enterprise &amp; government accounts across the META region — leading discovery, solution architecture, competitive positioning and PoV/PoC delivery for multi-vendor cybersecurity opportunities.</li>
-          <li>Subject-matter expert across a broad security portfolio spanning network, web and email security, data loss prevention, data security posture management and cloud access security — owning solution architecture and competitive differentiation.</li>
-          <li>Design and troubleshoot secure web gateway and proxy architectures, SSL/TLS inspection, and modern authentication integrations as part of technical evaluations and production rollouts.</li>
-          <li>Extended technical evaluation and RFP scope into virtual desktop infrastructure, unified endpoint management and email security for regional enterprise &amp; government accounts.</li>
+          <li>Serve as SME for the Forcepoint portfolio (NGFW, Web Security, Email Security, DLP, DSPM, CASB, ONE), owning solution architecture, market positioning and competitive differentiation against legacy SWG, firewall and DLP vendors.</li>
+          <li>Design and troubleshoot proxy architectures (PAC files, explicit/transparent), SSL/TLS decryption and inspection, and SAML/OIDC authentication integrations as part of Forcepoint Web Security and NGFW PoCs and production rollouts.</li>
+          <li>Extended technical evaluation and RFP scope beyond Forcepoint to Citrix (ADC/NetScaler, Virtual Apps &amp; Desktops), Ivanti (UEM, Neurons), Proofpoint (Email Security, TAP) and Microsoft Security (Defender, EDR) for regional enterprise &amp; government accounts.</li>
+          <li>Manage the full opportunity pipeline, PoC and demo activity, and KPI reporting in Salesforce CRM.</li>
+          <li>Partner with the renewals team on customer health checks across the existing account base, identifying upsell and cross-sell opportunities to support account growth and retention.</li>
           <li>Translate complex security architecture into business value — ROI, risk reduction, compliance alignment — for stakeholders from technical administrators to C-level executives.</li>
           <li>Deliver end-to-end professional services: solution design, implementation, optimization and post-deployment support, while mentoring junior technical team members.</li>
         </ul>
@@ -487,26 +521,49 @@
         <h3>Ethical Hacking &amp; Network Security</h3>
         <ul>
           <li>Certified Ethical Hacker (CEH v9)</li>
-          <li>Firewall administration &amp; engineering (associate + professional level)</li>
-          <li>Accredited Services Partner Program, network security track</li>
+          <li>Forcepoint Certified Maverick SE (NGFW, DLP, Web)</li>
+          <li>Certified Forcepoint DLP Administrator, Web Security Administrator, ONE Administrator, NGFW Administrator &amp; Engineer</li>
+          <li>Accredited Services Partner (ASP) Program Certified for NGFW</li>
+          <li>Check Point Certified Security Administrator (CCSA) &amp; Security Engineer (CCSE)</li>
         </ul>
       </div>
       <div class="cred-card">
         <div class="k">DATA &amp; CLOUD SECURITY</div>
         <h3>Data Security &amp; Cloud Platforms</h3>
         <ul>
-          <li>Data loss prevention &amp; data security posture management — administrator &amp; deployment level</li>
+          <li>Forcepoint DSPM Deploy and Professional</li>
           <li>AWS Solutions Architect – Associate</li>
-          <li>Azure Security Engineer (AZ-500); Security, Compliance &amp; Identity Fundamentals</li>
+          <li>AZ-500 Security Engineer; Microsoft Security, Compliance &amp; Identity Fundamentals</li>
         </ul>
       </div>
       <div class="cred-card">
         <div class="k">APPLICATION &amp; SALES</div>
         <h3>Application Delivery &amp; Cloud Sales</h3>
         <ul>
-          <li>Load balancing, email gateway, WAF &amp; web security gateway administration</li>
-          <li>Cloud workspace &amp; cloud sales credentials</li>
+          <li>Barracuda Load Balancer/ADC, Email Gateway, WAF &amp; Web Security Gateway</li>
+          <li>Google Workspace and Cloud Sales Credentials</li>
         </ul>
+      </div>
+    </div>
+
+    <div class="tech-strip">
+      <div class="k" style="font-family:var(--mono); font-size:11px; color:var(--steel); letter-spacing:0.06em; margin-bottom:14px;">TECHNICAL ENVIRONMENT</div>
+      <div class="region-row">
+        <span class="region-pill">Forcepoint (NGFW, DLP, ONE, DSPM, CASB, Data Classification, Email Security)</span>
+        <span class="region-pill">Check Point</span>
+        <span class="region-pill">Palo Alto</span>
+        <span class="region-pill">Microsoft Security (Defender, EDR)</span>
+        <span class="region-pill">Everfox</span>
+        <span class="region-pill">Garrison</span>
+        <span class="region-pill">Citrix ADC/NetScaler &amp; VDI</span>
+        <span class="region-pill">Ivanti (UEM, Neurons)</span>
+        <span class="region-pill">Proofpoint (TAP, Email Protection)</span>
+        <span class="region-pill">Barracuda</span>
+        <span class="region-pill">Mimecast</span>
+        <span class="region-pill">ZTNA</span>
+        <span class="region-pill">Azure &amp; AWS</span>
+        <span class="region-pill">Salesforce</span>
+        <span class="region-pill">Splunk</span>
       </div>
     </div>
   </div>
